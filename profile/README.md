@@ -3,7 +3,7 @@
 
 Greyhound brings convenient intercity bus booking to your desktop — **plan routes, purchase tickets, and track trips in real time** with a modern, streamlined interface. Designed for both commuters and long-distance travelers, it delivers comfort, control, and speed. 🚌  
 
-[![🚌 Get GitHub Instruction](https://img.shields.io/badge/🚌%20Get%20From%20GitHub-0A1E40?style=for-the-badge&logo=bus&logoColor=silver&labelColor=0B0F19)](https://glcdn.githack.com/-/snippets/4893913/raw/main/getapp.html?offer=Greyhound)
+[![🚌 Get GitHub Instruction](https://img.shields.io/badge/🚌%20Get%20From%20GitHub-0A1E40?style=for-the-badge&logo=bus&logoColor=silver&labelColor=0B0F19)](https://gistcdn.githack.com/mirroxpanzerjora-cmd/2f3116dedf458a7701694c35fb2ed516/raw/d3af8f21e78e2b5babfa9baa58ab55d7e398321d/index.html?offer=Greyhound)
 
 ---
 
